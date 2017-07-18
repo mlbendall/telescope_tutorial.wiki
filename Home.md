@@ -5,8 +5,11 @@ Welcome to the Telescope workshop!
 
 ## Table of Contents
 
-1. Module 1 - ColonialOne basics
+1. **Module 1 - Introduction and ColonialOne**
+    i. 
 
-2. Module 2 - Introduction to RNA-sequencing
+2. **Module 2 - Introduction to RNA-sequencing**
 
-3.  
+3. **Module 3 - Telescope**
+
+4. Module 4 - Differential Expression Analysis
