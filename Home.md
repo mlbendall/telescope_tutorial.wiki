@@ -4,19 +4,15 @@
 Welcome to the Telescope workshop! 
 
 ## Table of Contents
-<ol start="0">
-  <li><strong>Module 0 - Introduction and Cloud Computing</strong></li>
+<ol start="1">
+  <li><strong>Module 1 - Introduction and ColonialOne</strong></li>
   <ol start="i">
-    <li>[[Authors|Authors]]</li>
-    <li>[[Citation and Supplementary Materials|Citation]]</li>
-    <li>[[Syntax|Syntax]]</li>
-    <li>[[Intro to AWS Cloud Computing|Intro-to-AWS-Cloud-Computing]]</li>
-    <li>[[Logging into Amazon Cloud|Logging-into-Amazon-Cloud]]</li>
+    <li>[[Local Setup|Local-Setup]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
+    <li>[[ColonialOne|ColonialOne]]</li>
     <li>[[Environment|Environment]]</li>
-    <li>[[Resources|Resources]]</li>
   </ol>
-  <li><strong>Module 1 - Introduction to RNA sequencing</strong></li>
+  <li><strong>Module 2 - Introduction to RNA-sequencing</strong></li>
   <ol start="i">
     <li>[[Installation|Installation]]</li>
     <li>[[Reference Genomes|Reference-Genome]]</li>
@@ -25,7 +21,7 @@ Welcome to the Telescope workshop!
     <li>[[RNA-seq Data|RNAseq-Data]]</li>
     <li>[[PreAlignment QC|PreAlignment-QC]]</li>
   </ol>
-  <li><strong>Module 2 - RNA-seq Alignment and Visualization</strong></li>
+  <li><strong>Module 3 - Telescope</strong></li>
   <ol start="i">
     <li>[[Adapter Trim|Adapter-Trim]]</li>
     <li>[[Alignment|Alignment]]</li>
@@ -33,7 +29,7 @@ Welcome to the Telescope workshop!
     <li>[[Alignment Visualization|PostAlignment-Visualization]]</li>
     <li>[[Alignment QC|PostAlignment-QC]]</li>
   </ol>
-  <li><strong>Module 3 - Expression and Differential Expression</strong></li>
+  <li><strong>Module 4 - Expression and Differential Expression</strong></li>
   <ol start="i">  
     <li>[[Expression|Expression]]</li>
     <li>[[Differential Expression|Differential-Expression]]</li>
