@@ -34,6 +34,6 @@ cbi_sra_metadata2 urls SRP050377 > metadata/sample_urls.txt
 cbi_sra_metadata2 samples SRP050377 > metadata/sample_matrix.txt
 ```
 
-| [[Previous Section|ColonialOne]]          | [[This Section|Tutorial-Setup]]  | [[Next Section|Obtain Data]] |
+| [[Previous Section|Tutorial-Setup]]          | [[This Section|Obtain-Data]]  | [[Next Section|Sequence-Data-QC]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-| [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]] | [[Obtain Data|Obtain-Data]]  |
+| [[Tutorial Setup|Tutorial-Setup]]  | [[Obtain Data|Obtain-Data]] |  [[Sequence Data QC|Sequence-Data-QC]] |
