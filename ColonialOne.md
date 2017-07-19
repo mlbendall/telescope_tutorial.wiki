@@ -54,6 +54,6 @@ cd /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
 ```
 
 
-| [[Previous Section|Unix-Bootcamp]]          | [[This Section|ColonialOne]]  | [[Next Section|ColonialOne]] |
+| [[Previous Section|Unix-Bootcamp]]          | [[This Section|ColonialOne]]  | [[Next Section|Tutorial-Setup]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-| [[Unix Bootcamp|Unix-Bootcamp]] | [[ColonialOne|ColonialOne]] | [[ColonialOne|ColonialOne]]  |
+| [[Unix Bootcamp|Unix-Bootcamp]] | [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]]  |
