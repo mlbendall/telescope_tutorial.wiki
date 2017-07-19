@@ -13,7 +13,7 @@ mkdir -p /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
 cd /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
 ```
 
-| [[Previous Section|ColonialOne]]          | [[This Section|Tutorial-Setup]]  | [[Next Section|Obtaining Data]] |
+| [[Previous Section|ColonialOne]]          | [[This Section|Tutorial-Setup]]  | [[Next Section|Obtain Data]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-| [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]] | [[Obtaining Data|Obtaining-Data]]  |
+| [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]] | [[Obtain Data|Obtain-Data]]  |
 
