@@ -6,20 +6,20 @@ Welcome to the Telescope workshop!
 ## Table of Contents
 <ol start="1">
   <li><strong>Module 1 - Introduction and ColonialOne</strong></li>
-  <ol start="i">
+  <ol start="A">
     <li>[[Local Setup|Local-Setup]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
     <li>[[ColonialOne|ColonialOne]]</li>
-    <li>[[Environment|Environment]]</li>
+    <li>[[Tutorial Setup|Tutorial-Setup]]</li>
   </ol>
   <li><strong>Module 2 - Introduction to RNA-sequencing</strong></li>
-  <ol start="i">
-    <li>[[Installation|Installation]]</li>
-    <li>[[Reference Genomes|Reference-Genome]]</li>
+  <ol start="A">
+    <li>[[Obtaining Data|Obtain-Data]]</li>
+    <li>[[PreAlignment QC|PreAlignment-QC]]</li>
+    <li>[[Sequence|Reference-Genome]]</li>
     <li>[[Annotations|Annotation]]</li>
     <li>[[Indexing|Indexing]]</li>
     <li>[[RNA-seq Data|RNAseq-Data]]</li>
-    <li>[[PreAlignment QC|PreAlignment-QC]]</li>
   </ol>
   <li><strong>Module 3 - Telescope</strong></li>
   <ol start="i">
