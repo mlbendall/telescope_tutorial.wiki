@@ -1,4 +1,4 @@
-# 4 Identifying and obtaining RNA-seq data from GEO and SRA
+# 2A. Identifying and obtaining RNA-seq data from GEO and SRA
 
 ## Identify datasets of interest using GEO
 
