@@ -1,4 +1,4 @@
-# Unix Bootcamp Tutorial
+# 1-ii. Unix Bootcamp Tutorial
 
 **Adapted by : Jason Walker, McDonnell Genome Institute**<br>
 **Additional adaptation by : Alex Wagner, McDonnell Genome Institute**<br>
