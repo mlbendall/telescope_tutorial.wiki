@@ -16,7 +16,7 @@ make your local environment a bit more user-friendly.
 
 Once you have installed these three programs, I recommend you add them to your dock (at least for this workshop). Also, you can set up Cyberduck to integrate with TextWrangler by going to Cyberduck > Preferences:
 
-| [[Previous Section|Home]]          | [[This Section|Local-Setup]]  | [[Next Section|ColonialOne]] |
+| [[Previous Section|Home]]          | [[This Section|Local-Setup]]  | [[Next Section|Unix Bootcamp]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-| [[Home|Home]] | [[Local Setup|Local-Setup]] | [[ColonialOne|ColonialOne]]  |
+| [[Home|Home]] | [[Local Setup|Local-Setup]] | [[Unix Bootcamp|Unix-Bootcamp]]  |
 
