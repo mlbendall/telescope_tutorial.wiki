@@ -16,8 +16,6 @@ Raw genomic sequence data contains information that could potentially be used to
 
 
 ***
-***
-
 
 ## Practical Exercise
 
@@ -25,6 +23,9 @@ Raw genomic sequence data contains information that could potentially be used to
 
 + **Part 2:** Use the `cbi_sra_metadata` tool to download information about this dataset.
 
+***
+
+### Solution for Part 2
 
 ```
 module load cbiC1
