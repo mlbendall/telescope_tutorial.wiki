@@ -28,3 +28,7 @@ cbi_sra_metadata2 --email <you@email.com> fetch SRP050377
 cbi_sra_metadata2 urls SRP050377 > metadata/sample_urls.txt
 cbi_sra_metadata2 samples SRP050377 > metadata/sample_matrix.txt
 ```
+
+| [[Previous Section|ColonialOne]]          | [[This Section|Tutorial-Setup]]  | [[Next Section|Obtain Data]] |
+|:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
+| [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]] | [[Obtain Data|Obtain-Data]]  |
