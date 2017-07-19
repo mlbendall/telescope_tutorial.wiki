@@ -15,3 +15,7 @@ mkdir -p /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
 cd /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
 ```
 
+
+| [[Previous Section|Unix-Bootcamp]]          | [[This Section|ColonialOne]]  | [[Next Section|ColonialOne]] |
+|:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
+| [[Unix Bootcamp|Unix-Bootcamp]] | [[ColonialOne|ColonialOne]] | [[ColonialOne|ColonialOne]]  |
