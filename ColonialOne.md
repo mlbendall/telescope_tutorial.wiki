@@ -38,22 +38,6 @@ There are several partitions (aka "queues") currently configured on the system:
 
 Note that you must set a timelimit (with the -t flag, for example -t 1:00:00 would set a limit of one hour) for your jobs when submitting, otherwise they will be immediately rejected. This allows the Slurm scheduler to keep the system busy by backfilling when trying to allocate resources for larger jobs. Currently there is no maximum timelimit, but you are encouraged to keep jobs limited to a day - longer running processes should checkpoint and restart to avoid loosing significant amounts of outstanding work if there is a problem with the hardware or cluster configuration. The maximum timelimit for any job is 14 days.
 
-
-
-To login to ColonialOne, open a terminal window and use ssh to connect:
-
-```
-ssh [user]@colonialone.gwu.edu
-```
-
-If all goes well, you should see a message indicating that you have logged in.
-
-```
-mkdir -p /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
-cd /lustre/groups/nixonlab/$(whoami)/telescope_tutorial
-```
-
-
 | [[Previous Section|Unix-Bootcamp]]          | [[This Section|ColonialOne]]  | [[Next Section|Tutorial-Setup]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
 | [[Unix Bootcamp|Unix-Bootcamp]] | [[ColonialOne|ColonialOne]] | [[Tutorial Setup|Tutorial-Setup]]  |
