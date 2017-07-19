@@ -1,4 +1,6 @@
-# 2A. Identifying and obtaining RNA-seq data from GEO and SRA
+# 2-i. Identifying and obtaining RNA-seq data from GEO and SRA
+
+Although generating new data is important for answering specific research questions, there is a wealth of existing, publicly accessible data that can be leveraged for novel insights and generating hypotheses.
 
 ## Identify datasets of interest using GEO
 
@@ -15,18 +17,10 @@ Raw genomic sequence data contains information that could potentially be used to
 
 ### Practical Exercise
 
-+ **Part 1:** Search GEO for RNA-seq datasets related to autism using human iPSCs. Identify the SRA project accession number for the 
-+ **Part 2:** Download the 
++ **Part 1:** Search GEO for RNA-seq datasets related to autism using human iPSCs. Identify the SRA project accession number corresponding to this dataset.
 
++ **Part 2:** Use the `cbi_sra_metadata` tool to download information about this dataset.
 
-
-
-https://www.ncbi.nlm.nih.gov/geo/
-
-For this tutorial we are going to use data from 
-
-
-I have created a tool for accessing information from the SRA database to identify datasets of interest.
 
 ```
 module load cbiC1
