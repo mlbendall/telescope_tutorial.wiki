@@ -15,7 +15,11 @@ The [Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra) makes biolog
 Raw genomic sequence data contains information that could potentially be used to re-identify the original subjects in a study. Access to genomic data from clinical samples is thus controlled to protect individual privacy. Often, these projects will still appear in GEO and/or SRA, but the raw sequence data will only be accessible by applying for permission through dbGAP.
 
 
-### Practical Exercise
+***
+***
+
+
+## Practical Exercise
 
 + **Part 1:** Search GEO for RNA-seq datasets related to autism using human iPSCs. Identify the SRA project accession number corresponding to this dataset.
 
