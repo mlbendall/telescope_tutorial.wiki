@@ -32,6 +32,35 @@ module load cbiC1
 cbi_sra_metadata2 --email <you@email.com> fetch SRP050377
 cbi_sra_metadata2 urls SRP050377 > metadata/sample_urls.txt
 cbi_sra_metadata2 samples SRP050377 > metadata/sample_matrix.txt
+
+tail -n+2 metadata/sample_matrix.txt | cut -f1 > samples.txt
+```
+
+
+***
+
+## Extracting FASTQ files from SRA
+
+Download all the SRA files
+
+```
+wget -i metadata/sample_urls.txt
+```
+
+Make directory for each sample and move .sra files
+
+```
+while read samp; do mkdir -p $samp && mv $samp.sra $samp; done < samples.txt
+```
+
+Extract FASTQ from SRA using fastq-dump
+
+The argument -N and -X limit the output to 500K read pairs.
+
+```
+cat samples.txt | while read samp; do
+    fastq-dump -N 1000001 -X 1500000 -F -B -Q 33 --split-files -R --defline-qual '+' --gzip -O $samp $samp/$samp.sra
+done
 ```
 
 | [[Previous Section|Tutorial-Setup]]          | [[This Section|Obtain-Data]]  | [[Next Section|Sequence-Data-QC]] |
