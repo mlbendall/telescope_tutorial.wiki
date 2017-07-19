@@ -17,7 +17,7 @@ Raw genomic sequence data contains information that could potentially be used to
 
 ***
 
-## Practical Exercise
+## Practical Exercise 2
 
 + **Part 1:** Search GEO for RNA-seq datasets related to autism using human iPSCs. Identify the SRA project accession number corresponding to this dataset.
 
@@ -25,7 +25,7 @@ Raw genomic sequence data contains information that could potentially be used to
 
 ***
 
-### Solution for Part 2
+### Solution for Practical Exercise 2
 
 ```
 module load cbiC1
