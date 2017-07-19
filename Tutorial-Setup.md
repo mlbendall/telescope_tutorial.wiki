@@ -1,4 +1,4 @@
-# Setup for Telescope tutorial
+# 1-iv. Setup for Telescope tutorial
 
 To login to ColonialOne, open a terminal window and use ssh to connect:
 
