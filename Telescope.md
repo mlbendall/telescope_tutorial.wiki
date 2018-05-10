@@ -1,7 +1,16 @@
-Telescope takes as input a gene model representing transposable element transcripts and an alignment of reads to the reference genome.
+# Input
 
-The gene model must be represented as a `GTF` file.
+Telescope requires two key inputs for TE quantification:
 
-The alignment of reads to the genome is in either `SAM` or `BAM` format and **not coordinate sorted.**
-This is because all possible alignments for a read should appear consecutively in the file. By default, `bowtie2` outputs in the order. If you have a coordinate sorted `BAM` you can sort by read name to get the correct order.
++ **Gene model** representing transposable element transcripts. This should be in GTF format.
++ **Alignment** of reads to the reference genome. This should be in `SAM` or `BAM` format and **not coordinate sorted.** (Telescope expects all possible alignments for a read to appear consecutively in the file)
+
+I have created several annotations that are compatible with Telescope, available [here](https://github.com/mlbendall/telescope_annotation_db/blob/master/builds/README.md).
+
+For this tutorial we will download the HERV annotation for hg38:
+
+```bash
+wget -O HERV_rmsk.hg38.gtf https://github.com/mlbendall/telescope_annotation_db/raw/master/builds/HERV_rmsk.hg38.v2/transcripts.gtf
+```
+
 
