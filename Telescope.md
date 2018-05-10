@@ -1,4 +1,4 @@
-# Input
+## Input
 
 Telescope requires two key inputs for TE quantification:
 
